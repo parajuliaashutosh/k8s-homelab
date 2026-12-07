@@ -3,7 +3,8 @@ kind: Kustomization
 resources:
   - namespace.yaml
   - helmchart.yaml
-  - rbac.yaml
+  - rbac-view.yaml
+  - rbac-delete.yaml
   - networkpolicy.yaml
   - middleware.yaml
   - ingress.yaml
